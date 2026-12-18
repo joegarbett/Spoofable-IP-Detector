@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spoofable-ip-detector"
+version = "0.1.0"
+description = "Find IP access checks that may trust client IP headers without validating the proxy"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Spoofable IP Detector contributors"}]
+dependencies = []
+
+[project.scripts]
+spoofable-ip-detector = "spoofable_ip_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
